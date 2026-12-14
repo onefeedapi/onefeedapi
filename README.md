@@ -8,6 +8,12 @@ Research creators, compare brand mentions and explore public posts across Douyin
 
 [Explore the API](https://onefeedapi.com/apis/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [中文首页](https://onefeedapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Connect MCP](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi)
 
+[Python SDK on PyPI](https://pypi.org/project/onefeedapi/) · [Glama MCP connector](https://glama.ai/mcp/connectors/io.github.onefeedapi/onefeedapi-mcp)
+
+```sh
+python -m pip install onefeedapi
+```
+
 ## Choose a workflow · 选择数据分析任务
 
 Run these Python examples offline with synthetic data. Each repository supports one optional live page with an explicit USD budget.
