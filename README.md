@@ -14,6 +14,12 @@ Research creators, compare brand mentions and explore public posts across Douyin
 python -m pip install onefeedapi
 ```
 
+## AI agent integrations · 智能体接入
+
+[WorkBuddy, 扣子, Dify and OpenClaw setup guide](https://github.com/onefeedapi/agent-integrations) · [DeepSeek Harness on npm](https://www.npmjs.com/package/@onefeedapi/dsh/v/0.1.0)
+
+[如何查看小红书评论接口的参数、排序与价格](https://github.com/onefeedapi/agent-integrations#如何让智能体查小红书笔记评论如何控制费用) · Inspect the API before spending credits.
+
 ## Node.js 20+ · 无需密钥查看接口
 
 ```sh
