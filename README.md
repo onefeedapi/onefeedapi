@@ -1,12 +1,23 @@
 # OneFeedAPI
 
-![OneFeedAPI](https://raw.githubusercontent.com/onefeedapi/onefeedapi/main/logo.svg)
+<img src="https://raw.githubusercontent.com/onefeedapi/onefeedapi/main/logo.svg" alt="OneFeedAPI" width="64" height="64">
 
 **Social data for developers and AI agents · 社交平台数据 API 与 MCP**
 
 Research creators, compare brand mentions and explore public posts across Douyin, Xiaohongshu, WeChat, TikTok, X and more. Use the same API for scripts and AI workflows.
 
 [Explore the API](https://onefeedapi.com/apis/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [中文首页](https://onefeedapi.com/zh/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Connect MCP](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi)
+
+## Choose a workflow · 选择数据分析任务
+
+Run these Python examples offline with synthetic data. Each repository supports one optional live page with an explicit USD budget.
+
+- [Xiaohongshu API · 小红书收藏分析](https://github.com/onefeedapi/xiaohongshu-api)
+- [Douyin API · 抖音视频互动分析](https://github.com/onefeedapi/douyin-api)
+- [WeChat Official Accounts API · 公众号文章目录](https://github.com/onefeedapi/wechat-api)
+- [WeChat Channels API · 视频号作者分布](https://github.com/onefeedapi/wechat-channels-api)
+- [Douyin Xingtu API · 星图达人筛选](https://github.com/onefeedapi/douyin-xingtu-api)
+- [Xiaohongshu Pugongying API · 蒲公英报价对比](https://github.com/onefeedapi/pugongying-api)
 
 ## Start without a key
 
