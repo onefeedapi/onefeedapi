@@ -1,0 +1,82 @@
+{
+  "douyin.xingtu.creators.search": {
+    "path": "/v1/douyin/xingtu/creators/search",
+    "title": "Douyin Xingtu creator search",
+    "zh": "抖音星图达人搜索"
+  },
+  "xiaohongshu.pgy.creators.search": {
+    "path": "/v1/xiaohongshu/pgy/creators/search",
+    "title": "Xiaohongshu PGY creator search",
+    "zh": "小红书蒲公英博主搜索"
+  },
+  "douyin.videos.search": {
+    "path": "/v1/douyin/videos/search",
+    "title": "Douyin video search",
+    "zh": "抖音视频搜索"
+  },
+  "xiaohongshu.notes.search": {
+    "path": "/v1/xiaohongshu/notes/search",
+    "title": "Xiaohongshu note search",
+    "zh": "小红书笔记搜索"
+  },
+  "wechat_mp.accounts.search": {
+    "path": "/v1/wechat_mp/accounts/search",
+    "title": "WeChat Official Account name search",
+    "zh": "微信公众号账号搜索"
+  },
+  "wechat_channels.videos.search": {
+    "path": "/v1/wechat_channels/videos/search",
+    "title": "WeChat Channels video search",
+    "zh": "微信搜一搜视频号视频搜索"
+  },
+  "tiktok.videos.search": {
+    "path": "/v1/tiktok/videos/search",
+    "title": "TikTok video search",
+    "zh": "TikTok 视频搜索"
+  },
+  "instagram.users.search": {
+    "path": "/v1/instagram/users/search",
+    "title": "Instagram user search",
+    "zh": "Instagram 用户搜索"
+  },
+  "x.posts.search": {
+    "path": "/v1/x/posts/search",
+    "title": "X post search",
+    "zh": "X 帖子搜索"
+  },
+  "youtube.videos.search": {
+    "path": "/v1/youtube/videos/search",
+    "title": "YouTube video search",
+    "zh": "YouTube 视频搜索"
+  },
+  "bilibili.videos.search": {
+    "path": "/v1/bilibili/videos/search",
+    "title": "Bilibili video search",
+    "zh": "B站视频搜索"
+  },
+  "weibo.posts.search": {
+    "path": "/v1/weibo/posts/search",
+    "title": "Weibo realtime search",
+    "zh": "微博实时搜索"
+  },
+  "kuaishou.videos.search": {
+    "path": "/v1/kuaishou/videos/search",
+    "title": "Kuaishou video search",
+    "zh": "快手视频搜索"
+  },
+  "zhihu.posts.search": {
+    "path": "/v1/zhihu/posts/search",
+    "title": "Zhihu content search",
+    "zh": "知乎内容搜索"
+  },
+  "reddit.posts.search": {
+    "path": "/v1/reddit/posts/search",
+    "title": "Reddit post search",
+    "zh": "Reddit 帖子搜索"
+  },
+  "meta.ads.search": {
+    "path": "/v1/meta/ads/search",
+    "title": "Meta Ad Library search",
+    "zh": "Meta 广告库搜索"
+  }
+}
