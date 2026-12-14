@@ -28,6 +28,8 @@ Run these Python examples offline with synthetic data. Each repository supports 
 
 - [Xiaohongshu API · 小红书收藏分析](https://github.com/onefeedapi/xiaohongshu-api)
 - [Douyin API · 抖音视频互动分析](https://github.com/onefeedapi/douyin-api)
+- [Douyin Index API · 抖音指数与关联词 CSV](https://github.com/onefeedapi/douyin-index-api)
+- [TikTok API · 视频点赞率分析](https://github.com/onefeedapi/tiktok-api)
 - [WeChat Official Accounts API · 公众号文章目录](https://github.com/onefeedapi/wechat-api)
 - [WeChat Channels API · 视频号作者分布](https://github.com/onefeedapi/wechat-channels-api)
 - [Douyin Xingtu API · 星图达人筛选](https://github.com/onefeedapi/douyin-xingtu-api)
