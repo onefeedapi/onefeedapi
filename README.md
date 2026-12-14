@@ -14,6 +14,14 @@ Research creators, compare brand mentions and explore public posts across Douyin
 python -m pip install onefeedapi
 ```
 
+## Node.js 20+ · 无需密钥查看接口
+
+```sh
+npx -y onefeedapi describe xiaohongshu.notes.search
+```
+
+[CLI](https://www.npmjs.com/package/onefeedapi) · [JavaScript SDK](https://www.npmjs.com/package/@onefeedapi/sdk) · [MCP bridge](https://www.npmjs.com/package/@onefeedapi/mcp) · [Agent skills](https://github.com/onefeedapi/skills)
+
 ## Choose a workflow · 选择数据分析任务
 
 Run these Python examples offline with synthetic data. Each repository supports one optional live page with an explicit USD budget.
