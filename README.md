@@ -16,6 +16,11 @@ python -m pip install onefeedapi
 
 ## AI agent integrations · 智能体接入
 
+[Claude Code](https://github.com/onefeedapi/claude-onefeedapi) · [Codex](https://github.com/onefeedapi/codex-onefeedapi) · [n8n community node](https://github.com/onefeedapi/n8n-nodes-onefeedapi/releases/latest) · [LangChain Python wheel](https://github.com/onefeedapi/langchain-onefeedapi/releases/latest) · [Dify plugin package](https://github.com/onefeedapi/dify-plugin-onefeedapi/releases/latest)
+
+Install from the linked GitHub repositories. Start with a price lookup before authorizing any live request.
+
+
 [WorkBuddy, 扣子, Dify and OpenClaw setup guide](https://github.com/onefeedapi/agent-integrations) · [DeepSeek Harness on npm](https://www.npmjs.com/package/@onefeedapi/dsh/v/0.1.0)
 
 [如何查看小红书评论接口的参数、排序与价格](https://github.com/onefeedapi/agent-integrations#如何让智能体查小红书笔记评论如何控制费用) · Inspect the API before spending credits.
