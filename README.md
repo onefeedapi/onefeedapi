@@ -33,6 +33,16 @@ npx -y onefeedapi describe xiaohongshu.notes.search
 
 [CLI](https://www.npmjs.com/package/onefeedapi) · [JavaScript SDK](https://www.npmjs.com/package/@onefeedapi/sdk) · [MCP bridge](https://www.npmjs.com/package/@onefeedapi/mcp) · [Agent skills](https://github.com/onefeedapi/skills)
 
+## Try a sample · 用示例数据试跑
+
+| Goal | Start here |
+|---|---|
+| Analyze comments, rank posts or review creator quotes · 评论分拣、笔记排行、达人报价 | [Five Dify and n8n workflows with sample JSON](https://github.com/onefeedapi/agent-integrations/tree/main/workflows) |
+| Plan research in an AI assistant · 让智能体先列计划和费用 | [24 skills on Skills.sh](https://skills.sh/onefeedapi/skills) |
+| Check live API parameters · 查看实时接口参数 | [Dify plugin](https://marketplace.dify.ai/plugins/onefeedapi/onefeedapi) · [Apify preview](https://apify.com/onefeedapi/xiaohongshu-note-search) |
+
+The workflow samples run offline. Live API calls use credits. Apify compute costs may apply even to a preview.
+
 ## Choose a workflow · 选择数据分析任务
 
 Run these Python examples offline with synthetic data. Each repository supports one optional live page with an explicit USD budget.
