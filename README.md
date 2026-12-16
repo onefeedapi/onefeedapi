@@ -57,6 +57,22 @@ Run these Python examples offline with synthetic data. Each repository supports 
 - [Douyin Xingtu API · 星图达人筛选](https://github.com/onefeedapi/douyin-xingtu-api)
 - [Xiaohongshu Pugongying API · 蒲公英报价对比](https://github.com/onefeedapi/pugongying-api)
 
+- [YouTube API · 每千次播放评论数](https://github.com/onefeedapi/youtube-api)
+- [Instagram API · 评论常见问题分类](https://github.com/onefeedapi/instagram-api)
+- [Bilibili API · 每百次点赞收藏数](https://github.com/onefeedapi/bilibili-api)
+- [Weibo API · 微博提及时间线（UTC）](https://github.com/onefeedapi/weibo-api)
+- [Reddit API · 各社区评论数中位数](https://github.com/onefeedapi/reddit-api)
+- [Zhihu API · 知乎问题去重](https://github.com/onefeedapi/zhihu-api)
+- [Kuaishou API · 快手视频时长分布](https://github.com/onefeedapi/kuaishou-api)
+
+## Export saved pages · 本地导出
+
+Use saved JSON or the included samples to create CSV files offline. 无需密钥，可直接用示例数据试跑。
+
+- [WeChat article index · 公众号文章目录去重](https://github.com/onefeedapi/wechat-article-export)
+- [Xiaohongshu comments · 小红书评论去重与部分脱敏](https://github.com/onefeedapi/xiaohongshu-comment-export)
+- [Keyword comparison · 对比小红书和抖音样本的关键词命中率](https://github.com/onefeedapi/onefeedapi/tree/main/examples/social-media-monitor)
+
 ## Start without a key
 
 ```sh
