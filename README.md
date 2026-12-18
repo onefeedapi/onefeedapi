@@ -14,6 +14,16 @@ Research creators, compare brand mentions and explore public posts across Douyin
 python -m pip install onefeedapi
 ```
 
+## 按任务开始 · Choose a workflow
+
+| 任务 | 免费起步 · Start without a key | 工具 |
+|---|---|---|
+| 视频号转文字 · WeChat Channels | [预览 SRT 与逐字稿](https://onefeedapi.com/zh/tools/wechat-channels-transcript/?utm_source=github&utm_medium=referral&utm_campaign=wechat-channels-mcp) | [MCP](https://github.com/onefeedapi/wechat-channels-mcp) · [CLI](https://github.com/onefeedapi/wechat-channels-api) |
+| 小红书笔记与评论 · RedNote | [检查接口和价格](guides/rednote-mcp.md) | [MCP](https://github.com/onefeedapi/xiaohongshu-mcp) · [CSV / JSON](https://github.com/onefeedapi/xiaohongshu-comment-export) |
+| 公众号文章目录 · WeChat Official Accounts | [试跑离线样例](guides/wechat.md) | [CSV / Markdown](https://github.com/onefeedapi/wechat-article-export) |
+
+Start with an offline demo or a free schema lookup. Live data requires an API key and a spending limit. 空结果和部分异常可能产生费用，查询前请核对价格。
+
 ## AI agent integrations · 智能体接入
 
 [Claude Code](https://github.com/onefeedapi/claude-onefeedapi) · [Codex](https://github.com/onefeedapi/codex-onefeedapi) · [n8n community node](https://github.com/onefeedapi/n8n-nodes-onefeedapi/releases/latest) · [LangChain Python wheel](https://github.com/onefeedapi/langchain-onefeedapi/releases/latest) · [Dify plugin package](https://github.com/onefeedapi/dify-plugin-onefeedapi/releases/latest)
