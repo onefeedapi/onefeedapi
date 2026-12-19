@@ -138,3 +138,9 @@ Preview is free. For a live search install the OneFeedAPI Python client, configu
 [Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi)
 
 Contact: support@onefeedapi.com
+
+**[从一条公开链接开始](https://onefeedapi.com/apis/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=field_note)**
+
+已有笔记链接就直接查评论。只有关键词才需要先搜索、选定笔记，再读取评论。两步分开计费。
+
+A known note URL skips a paid search. Search first only when the note is unknown.
