@@ -47,7 +47,7 @@ npx -y onefeedapi describe xiaohongshu.notes.search
 
 | Goal | Start here |
 |---|---|
-| 小红书评论翻页去重 · Check overlapping comment pages | [互动实验](https://onefeedapi.github.io/agent-integrations/comment-audit/) · [English walkthrough, n8n and Postman examples](https://onefeedapi.github.io/agent-integrations/comment-audit/#en) |
+| 小红书评论批量导出 · Export RedNote comments to CSV | [互动实验](https://onefeedapi.github.io/agent-integrations/comment-audit/) · [English walkthrough, n8n and Postman examples](https://onefeedapi.github.io/agent-integrations/comment-audit/#en) |
 | Analyze comments, rank posts or review creator quotes · 评论分拣、笔记排行、达人报价 | [Five Dify and n8n workflows with sample JSON](https://github.com/onefeedapi/agent-integrations/tree/main/workflows) |
 | Plan research in an AI assistant · 让智能体先列计划和费用 | [24 skills on Skills.sh](https://skills.sh/onefeedapi/skills) |
 | Check live API parameters · 查看实时接口参数 | [Dify plugin](https://marketplace.dify.ai/plugins/onefeedapi/onefeedapi) · [Apify preview](https://apify.com/onefeedapi/xiaohongshu-note-search) |
