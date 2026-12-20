@@ -1,5 +1,39 @@
 # OneFeedAPI
 
+**中国社媒数据 API 与 MCP 开发指南 · Social data APIs and MCP for Chinese platforms**
+
+[中文教程](README.zh-CN.md) · [English guide](README.en.md)
+
+[免费注册并领取试用额度](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=readme_zh) · [查看定价](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=readme_zh) · [Sign up for trial credit](https://onefeedapi.com/en/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=readme_en) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=readme_en)
+
+用一个具体问题选择工具。找小红书选题从笔记搜索开始，筛选测评达人用星图搜索，整理公众号目录先查账号。下方脚本可在不发送请求的情况下检查搜索条件。
+
+Choose the source for the decision at hand. Use RedNote for note discovery, Xingtu for a creator shortlist and WeChat account search to identify a publisher. Preview the query locally before fetching anything.
+
+<details>
+<summary>按功能查看接口文档 · Endpoint reference</summary>
+
+| 中文接口文档 | API reference |
+|---|---|
+| [抖音星图达人搜索](https://onefeedapi.com/zh/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Douyin Xingtu creator search](https://onefeedapi.com/apis/douyin/xingtu/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [小红书蒲公英博主搜索](https://onefeedapi.com/zh/apis/xiaohongshu/pgy/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Xiaohongshu PGY creator search](https://onefeedapi.com/apis/xiaohongshu/pgy/creators/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [抖音视频搜索](https://onefeedapi.com/zh/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Douyin video search](https://onefeedapi.com/apis/douyin/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [小红书笔记搜索](https://onefeedapi.com/zh/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Xiaohongshu note search](https://onefeedapi.com/apis/xiaohongshu/notes/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [微信公众号账号搜索](https://onefeedapi.com/zh/apis/wechat_mp/accounts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [WeChat Official Account name search](https://onefeedapi.com/apis/wechat_mp/accounts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [微信搜一搜视频号视频搜索](https://onefeedapi.com/zh/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [WeChat Channels video search](https://onefeedapi.com/apis/wechat_channels/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [TikTok 视频搜索](https://onefeedapi.com/zh/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [TikTok video search](https://onefeedapi.com/apis/tiktok/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [Instagram 用户搜索](https://onefeedapi.com/zh/apis/instagram/users/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Instagram user search](https://onefeedapi.com/apis/instagram/users/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [X 帖子搜索](https://onefeedapi.com/zh/apis/x/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [X post search](https://onefeedapi.com/apis/x/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [YouTube 视频搜索](https://onefeedapi.com/zh/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [YouTube video search](https://onefeedapi.com/apis/youtube/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [B站视频搜索](https://onefeedapi.com/zh/apis/bilibili/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Bilibili video search](https://onefeedapi.com/apis/bilibili/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [微博实时搜索](https://onefeedapi.com/zh/apis/weibo/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Weibo realtime search](https://onefeedapi.com/apis/weibo/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [快手视频搜索](https://onefeedapi.com/zh/apis/kuaishou/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Kuaishou video search](https://onefeedapi.com/apis/kuaishou/videos/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [知乎内容搜索](https://onefeedapi.com/zh/apis/zhihu/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Zhihu content search](https://onefeedapi.com/apis/zhihu/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [Reddit 帖子搜索](https://onefeedapi.com/zh/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Reddit post search](https://onefeedapi.com/apis/reddit/posts/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+| [Meta 广告库搜索](https://onefeedapi.com/zh/apis/meta/ads/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_zh) | [Meta Ad Library search](https://onefeedapi.com/apis/meta/ads/search/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi&utm_content=reference_en) |
+
+</details>
+
 <img src="https://raw.githubusercontent.com/onefeedapi/onefeedapi/main/logo.svg" alt="OneFeedAPI" width="64" height="64">
 
 **Social data for developers and AI agents · 社交平台数据 API 与 MCP**
@@ -136,7 +170,7 @@ python3 examples/search.py xiaohongshu.notes.search "户外露营"
 
 Preview is free. For a live search install the OneFeedAPI Python client, configure ONEFEED_API_KEY in your local environment and explicitly pass --max-price with a USD limit. A new run is a new request. Each page can incur charges, including empty results and some failures. Check the receipt before retrying. Never put secrets or customer data in public issues.
 
-[Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Console](https://onefeedapi.com/console/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi)
+[Docs](https://onefeedapi.com/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [中文文档](https://onefeedapi.com/zh/docs/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) · [Pricing](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi)
 
 Contact: support@onefeedapi.com
 
