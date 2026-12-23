@@ -4,6 +4,12 @@
 
 用一个具体问题选择工具。找小红书选题从笔记搜索开始，筛选测评达人用星图搜索，整理公众号目录先查账号。下方脚本可在不发送请求的情况下检查搜索条件。
 
+### 只想找公众号文章？
+
+在 [Apify 公众号工具](https://apify.com/onefeedapi/wechat-official-account-articles) 选择 `apify`，输入关键词即可，不用另填 OneFeedAPI Key。搜索返回列表，读取正文要另开一次运行。两次均有结果时，结果费合计 0.06 美元。只想核对参数就保留默认的 `preview`。
+
+已有导出的列表？用[离线样例](https://github.com/onefeedapi/skills/blob/main/START.md)练习区分重复链接、同题报道与独立来源。
+
 ## 示例与结果核对
 
 在仓库根目录运行。

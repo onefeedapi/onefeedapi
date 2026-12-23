@@ -4,6 +4,12 @@
 
 Choose the source for the decision at hand. Use RedNote for note discovery, Xingtu for a creator shortlist and WeChat account search to identify a publisher. Preview the query locally before fetching anything.
 
+### Find WeChat coverage without a separate API key
+
+Open [WeChat Article Search](https://apify.com/onefeedapi/wechat-official-account-articles) and choose `apify`. A keyword search returns a list. Reading the full text of one article takes a second run. Each non-empty result costs $0.03 in result fees. Apify platform fees may apply. Keep `preview` selected to check parameters without retrieving articles.
+
+Already have a CSV? [Try the offline coverage exercise](https://github.com/onefeedapi/skills/blob/main/START.md) to separate duplicate links from genuinely distinct reporting.
+
 ## Try the example and check the result
 
 Run from the repository root.
