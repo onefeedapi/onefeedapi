@@ -10,6 +10,19 @@ Open [WeChat Article Search](https://apify.com/onefeedapi/wechat-official-accoun
 
 Already have a CSV? [Try the offline coverage exercise](https://github.com/onefeedapi/skills/blob/main/START.md) to separate duplicate links from genuinely distinct reporting.
 
+## Already have the data?
+
+- [Keep timestamps in a WeChat Channels transcript](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+
+- [Include usage rights in a Douyin Xingtu quote](https://github.com/onefeedapi/skills/blob/main/xingtu-rate-card/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill xingtu-rate-card`
+
+- [Check typical RedNote Pugongying performance with the median](https://github.com/onefeedapi/skills/blob/main/pgy-case-median/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill pgy-case-median`
+
+[Check three worked examples offline](https://github.com/onefeedapi/skills#readme) · [Creator Desk](https://github.com/onefeedapi/creator-desk)
+
 ## Try the example and check the result
 
 Run from the repository root.

@@ -10,6 +10,19 @@
 
 已有导出的列表？用[离线样例](https://github.com/onefeedapi/skills/blob/main/START.md)练习区分重复链接、同题报道与独立来源。
 
+## 已有数据，想直接分析？
+
+- [视频号转写时保留原始时间戳](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+
+- [核算抖音星图报价中的额外授权费](https://github.com/onefeedapi/skills/blob/main/xingtu-rate-card/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill xingtu-rate-card`
+
+- [用中位数判断小红书蒲公英达人的典型表现](https://github.com/onefeedapi/skills/blob/main/pgy-case-median/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill pgy-case-median`
+
+[用三组样例离线验算](https://github.com/onefeedapi/skills#readme) · [Creator Desk](https://github.com/onefeedapi/creator-desk)
+
 ## 示例与结果核对
 
 在仓库根目录运行。

@@ -64,6 +64,19 @@ Research creators, compare brand mentions and explore public posts across Douyin
 python -m pip install onefeedapi
 ```
 
+## 已有数据，想直接分析？ · Already have the data?
+
+- [视频号转写时保留原始时间戳 · Keep timestamps in a WeChat Channels transcript](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
+
+- [核算抖音星图报价中的额外授权费 · Include usage rights in a Douyin Xingtu quote](https://github.com/onefeedapi/skills/blob/main/xingtu-rate-card/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill xingtu-rate-card`
+
+- [用中位数判断小红书蒲公英达人的典型表现 · Check typical RedNote Pugongying performance with the median](https://github.com/onefeedapi/skills/blob/main/pgy-case-median/SKILL.md)<br>
+  `npx skills add onefeedapi/skills --skill pgy-case-median`
+
+[用三组样例离线验算 · Check three worked examples offline](https://github.com/onefeedapi/skills#readme) · [Creator Desk](https://github.com/onefeedapi/creator-desk)
+
 ## 按任务开始 · Choose a workflow
 
 | 任务 | 免费起步 · Start without a key | 工具 |
@@ -99,7 +112,7 @@ npx -y onefeedapi describe xiaohongshu.notes.search
 |---|---|
 | 小红书评论批量导出 · Export RedNote comments to CSV | [互动实验](https://onefeedapi.github.io/agent-integrations/comment-audit/) · [English walkthrough, n8n and Postman examples](https://onefeedapi.github.io/agent-integrations/comment-audit/#en) |
 | Analyze comments, rank posts or review creator quotes · 评论分拣、笔记排行、达人报价 | [Five Dify and n8n workflows with sample JSON](https://github.com/onefeedapi/agent-integrations/tree/main/workflows) |
-| Plan research in an AI assistant · 让智能体先列计划和费用 | [70 个可选技能 · All 70 workflows](https://github.com/onefeedapi/skills/blob/main/INSTALL.md) · [Skills.sh directory](https://skills.sh/onefeedapi/skills) |
+| Plan research in an AI assistant · 让智能体先列计划和费用 | [71 个可选技能 · All 71 workflows](https://github.com/onefeedapi/skills/blob/main/INSTALL.md) · [Skills.sh directory](https://skills.sh/onefeedapi/skills) |
 | Check live API parameters · 查看实时接口参数 | [Dify plugin](https://marketplace.dify.ai/plugins/onefeedapi/onefeedapi) · [Apify preview](https://apify.com/onefeedapi/xiaohongshu-note-search) |
 
 The workflow samples run offline. Live API calls use credits. Apify compute costs may apply even to a preview.
