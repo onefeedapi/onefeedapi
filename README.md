@@ -1,5 +1,9 @@
 # OneFeedAPI
 
+OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
+
+Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 platforms and 296 operations. Check [live prices](https://onefeedapi.com/pricing/) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.
+
 **中国社媒数据 API 与 MCP 开发指南 · Social data APIs and MCP for Chinese platforms**
 
 [中文教程](README.zh-CN.md) · [English guide](README.en.md)
@@ -68,7 +72,7 @@ python -m pip install onefeedapi
 | 小红书笔记与评论 · RedNote | [检查接口和价格](guides/rednote-mcp.md) | [MCP](https://github.com/onefeedapi/xiaohongshu-mcp) · [CSV / JSON](https://github.com/onefeedapi/xiaohongshu-comment-export) |
 | 公众号文章目录 · WeChat Official Accounts | [试跑离线样例](guides/wechat.md) | [CSV / Markdown](https://github.com/onefeedapi/wechat-article-export) |
 
-Start with an offline demo or a free schema lookup. Live data requires an API key and a spending limit. 空结果和部分异常可能产生费用，查询前请核对价格。
+Start with an offline demo or a free schema lookup. Live data requires an API key and a spending limit. 失败请求不扣费，成功返回空列表可能计费，查询前请核对价格。
 
 ## AI agent integrations · 智能体接入
 
