@@ -66,6 +66,13 @@ python -m pip install onefeedapi
 
 ## 已有数据，想直接分析？ · Already have the data?
 
+[按任务选一个技能 · Choose one of 47 workflows](https://github.com/onefeedapi/skills/blob/main/FIELD-GUIDE.md) · [离线样例 / Sample inputs](https://github.com/onefeedapi/agent-integrations/tree/main/workbuddy/examples)
+
+拿到的是逐字稿、达人报价，还是历史投放成本？分别用同一个样例核对片段时长、报价差额或 CPM 变化。只分析粘贴的数据时，先关闭外部工具。
+
+Choose a task before installing. For example, compare CPM from 80 to 100 for one creator. Expect +25%. If the first value is zero, report only the difference. Disable external tools for saved samples.
+
+
 - [视频号转写时保留原始时间戳 · Keep timestamps in a WeChat Channels transcript](https://github.com/onefeedapi/skills/blob/main/wechat-channels-transcript/SKILL.md)<br>
   `npx skills add onefeedapi/skills --skill wechat-channels-transcript`
 
