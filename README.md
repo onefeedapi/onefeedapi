@@ -14,17 +14,21 @@ Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 
 
 Choose the source for the decision at hand. Use RedNote for note discovery, Xingtu for a creator shortlist and WeChat account search to identify a publisher. Preview the query locally before fetching anything.
 
-### 只想找公众号文章？
+### 在 Apify 上按任务选工具 · Choose an Apify Actor
 
-在 [Apify 公众号工具](https://apify.com/onefeedapi/wechat-official-account-articles) 选择 `apify`，输入关键词即可，不用另填 OneFeedAPI Key。搜索返回列表，读取正文要另开一次运行。两次均有结果时，结果费合计 0.06 美元。只想核对参数就保留默认的 `preview`。
+| 手上的信息 · Start with | 工具 · Actor | 结果 · Output |
+| --- | --- | --- |
+| 关键词 · Keyword | [小红书笔记搜索 · RedNote search](https://apify.com/onefeedapi/xiaohongshu-note-search) | 笔记列表 · Matching notes |
+| 笔记 ID · Note ID | [小红书评论导出 · RedNote comments](https://apify.com/onefeedapi/xiaohongshu-comment-export) | 评论表 · CSV or JSON |
+| 想看今天的热门话题 · No keyword yet | [抖音热榜 · Douyin trends](https://apify.com/onefeedapi/douyin-trends) | 话题排名 · Ranked topics |
+| 视频 ID · Video ID | [抖音视频信息 · Douyin video](https://apify.com/onefeedapi/douyin-video-media-links) | 视频信息和媒体链接 · Metadata and media links |
+| 关键词或文章链接 · Keyword or article URL | [公众号文章 · WeChat articles](https://apify.com/onefeedapi/wechat-official-account-articles) | 按关键词找文章，按链接读正文 · Search by keyword or read by URL |
 
-已有导出的列表？用[离线样例](https://github.com/onefeedapi/skills/blob/main/START.md)练习区分重复链接、同题报道与独立来源。
+以公众号为例，保留 `preview` 可先看报价。选 `apify` 后无需另填 OneFeedAPI Key。搜索一次再读取一篇正文需运行两次，两次均有结果时共收 0.06 美元结果费。Apify 可能另收平台费，预览也可能产生平台费。
 
-### Find WeChat coverage without a separate API key
+For WeChat, check the price in `preview` or select `apify` to use Apify billing without a OneFeedAPI key. One search and one article lookup take two runs. If both return data, the result fees total $0.06. Apify platform fees may apply even in preview.
 
-Open [WeChat Article Search](https://apify.com/onefeedapi/wechat-official-account-articles) and choose `apify`. A keyword search returns a list. Reading the full text of one article takes a second run. Each non-empty result costs $0.03 in result fees. Apify platform fees may apply. Keep `preview` selected to check parameters without retrieving articles.
-
-Already have a CSV? [Try the offline coverage exercise](https://github.com/onefeedapi/skills/blob/main/START.md) to separate duplicate links from genuinely distinct reporting.
+[已有 CSV？离线练习去重 · Check duplicate coverage offline](https://github.com/onefeedapi/skills/blob/main/START.md) · [查看示例任务 · Browse example tasks](https://github.com/onefeedapi/onefeedapi-apify#apify-example-tasks)
 
 <details>
 <summary>按功能查看接口文档 · Endpoint reference</summary>
