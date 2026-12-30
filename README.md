@@ -1,5 +1,7 @@
 # OneFeedAPI
 
+[Postman, Activepieces and Langflow](integrations/) · Preview searches before enabling live requests.
+
 OneFeedAPI 提供小红书笔记搜索、抖音热榜和微信公众号文章查询等 296 项接口，覆盖 22 个平台。可先查看[实时价格](https://onefeedapi.com/zh/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi)，再决定是否调用。请求失败不扣费。成功返回空列表可能计费，批量任务按成功子请求结算。
 
 Search RedNote notes, check Douyin trends or retrieve WeChat articles across 22 platforms and 296 operations. Check [live prices](https://onefeedapi.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=onefeedapi) before making a request. Failed requests are free. Successful empty pages can cost credits. Batch jobs charge only for successful components.

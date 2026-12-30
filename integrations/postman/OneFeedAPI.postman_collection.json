@@ -1,0 +1,91 @@
+{
+  "info": {
+    "name": "OneFeedAPI | RedNote, Douyin and WeChat search",
+    "description": "Select a single request by name. Set ONEFEEDAPI_KEY, SEARCH_QUERY, MAX_PRICE_USD and LIVE_OPERATION in a private local environment. Each live request may incur a charge. Clear LIVE_OPERATION after use. See https://onefeedapi.com/pricing/ for prices.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const token = pm.environment.get('ONEFEEDAPI_KEY');",
+          "const cap = pm.environment.get('MAX_PRICE_USD');",
+          "const query = pm.environment.get('SEARCH_QUERY');",
+          "if (!token || !query || !String(query).trim() || !/^(0|[1-9]\\d*)(\\.\\d{1,6})?$/.test(cap) ||",
+          "    !(Number(cap) > 0) || !Number.isFinite(Number(cap)) || pm.environment.get('LIVE_OPERATION') !== pm.info.requestName) {",
+          "  console.warn('Skipped. Set local key, query, positive USD cap and LIVE_OPERATION matching this request name.');",
+          "  pm.execution.skipRequest();",
+          "} else {",
+          "  pm.variables.set('searchText', encodeURIComponent(query));",
+          "  pm.request.headers.upsert({key: 'Authorization', value: 'Bearer ' + token});",
+          "  pm.request.headers.upsert({key: 'X-Max-Price', value: String(cap)});",
+          "}"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test('Search returned data', () => {",
+          "  pm.response.to.have.status(200);",
+          "  pm.expect(pm.response.json().data).to.exist;",
+          "});"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "xiaohongshu.notes.search",
+      "request": {
+        "method": "GET",
+        "url": "https://onefeedapi.com/v1/xiaohongshu/notes/search?query={{searchText}}",
+        "description": "Xiaohongshu note search · 小红书笔记搜索\n\nhttps://onefeedapi.com/apis/xiaohongshu/notes/search/"
+      }
+    },
+    {
+      "name": "douyin.videos.search",
+      "request": {
+        "method": "GET",
+        "url": "https://onefeedapi.com/v1/douyin/videos/search?query={{searchText}}",
+        "description": "Douyin video search · 抖音视频搜索\n\nhttps://onefeedapi.com/apis/douyin/videos/search/"
+      }
+    },
+    {
+      "name": "wechat_mp.accounts.search",
+      "request": {
+        "method": "GET",
+        "url": "https://onefeedapi.com/v1/wechat_mp/accounts/search?query={{searchText}}",
+        "description": "WeChat Official Account name search · 微信公众号账号搜索\n\nhttps://onefeedapi.com/apis/wechat_mp/accounts/search/"
+      }
+    },
+    {
+      "name": "douyin.xingtu.creators.search",
+      "request": {
+        "method": "GET",
+        "url": "https://onefeedapi.com/v1/douyin/xingtu/creators/search?query={{searchText}}&search_type=content",
+        "description": "Douyin Xingtu creator search · 抖音星图达人搜索\n\nhttps://onefeedapi.com/apis/douyin/xingtu/creators/search/"
+      }
+    },
+    {
+      "name": "xiaohongshu.pgy.creators.search",
+      "request": {
+        "method": "GET",
+        "url": "https://onefeedapi.com/v1/xiaohongshu/pgy/creators/search?query={{searchText}}",
+        "description": "Xiaohongshu PGY creator search · 小红书蒲公英博主搜索\n\nhttps://onefeedapi.com/apis/xiaohongshu/pgy/creators/search/"
+      }
+    },
+    {
+      "name": "wechat_channels.videos.search",
+      "request": {
+        "method": "GET",
+        "url": "https://onefeedapi.com/v1/wechat_channels/videos/search?query={{searchText}}",
+        "description": "WeChat Channels video search · 微信搜一搜视频号视频搜索\n\nhttps://onefeedapi.com/apis/wechat_channels/videos/search/"
+      }
+    }
+  ]
+}

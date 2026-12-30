@@ -1,0 +1,10 @@
+{
+  "name":"@onefeedapi/piece-onefeedapi",
+  "version":"0.1.0",
+  "description":"Search RedNote notes, Douyin videos and WeChat publishers with a per-request USD cap",
+  "main":"dist/index.js",
+  "files":["dist/index.js"],
+  "scripts":{"build":"tsc index.ts --module commonjs --target es2022 --skipLibCheck --strict --outDir dist","test":"npm run build && node --test offline.cjs"},
+  "dependencies":{"@activepieces/pieces-framework":"0.32.0"},
+  "devDependencies":{"typescript":"5.8.3","@types/node":"22.20.8"}
+}

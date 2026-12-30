@@ -1,5 +1,7 @@
 # 中国社媒数据 API 与 MCP 开发指南
 
+[Postman 请求集合、Activepieces 节点和 Langflow 组件](integrations/) · 默认跳过或本地预览，启用实时请求后才会访问 API。
+
 [English](README.en.md) · [OneFeedAPI](README.md)
 
 用一个具体问题选择工具。找小红书选题从笔记搜索开始，筛选测评达人用星图搜索，整理公众号目录先查账号。下方脚本可在不发送请求的情况下检查搜索条件。

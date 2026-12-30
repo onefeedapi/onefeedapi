@@ -1,5 +1,7 @@
 # Social data APIs and MCP for Chinese platforms
 
+[Postman, Activepieces and Langflow](integrations/) · Preview searches before enabling live requests.
+
 [简体中文](README.zh-CN.md) · [OneFeedAPI](README.md)
 
 Choose the source for the decision at hand. Use RedNote for note discovery, Xingtu for a creator shortlist and WeChat account search to identify a publisher. Preview the query locally before fetching anything.
